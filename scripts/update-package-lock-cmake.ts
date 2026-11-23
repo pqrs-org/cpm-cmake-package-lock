@@ -1,4 +1,4 @@
-#!npx tsx
+#!/usr/bin/env -S pnpm exec tsx
 
 import fs from "fs";
 import process from "process";
