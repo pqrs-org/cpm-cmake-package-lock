@@ -1,9 +1,9 @@
 {
   "dependencies": {
     "@octokit/rest": "^21.1.1",
-    "tsx": "^4.22.4"
+    "tsx": "^4.23.15"
   },
   "devDependencies": {
-    "@types/node": "^22.19.21"
+    "@types/node": "^22.20.5"
   }
 }
