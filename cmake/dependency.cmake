@@ -74,10 +74,8 @@ set(_DEPS_pqrs_osx_file_monitor
   "pqrs_cf_array"
   "pqrs_cf_string"
   "pqrs_dispatcher"
-  "pqrs_environment_variable"
   "pqrs_filesystem"
   "pqrs_gsl"
-  "type_safe"
 )
 set(_DEPS_pqrs_osx_frontmost_application_monitor
   "nod"
@@ -105,11 +103,13 @@ set(_DEPS_pqrs_osx_input_source_monitor
 )
 set(_DEPS_pqrs_osx_input_source_selector
   "pqrs_dispatcher"
+  "pqrs_hash"
   "pqrs_json"
   "pqrs_osx_input_source"
 )
 set(_DEPS_pqrs_osx_iokit_hid_device
   "pqrs_cf_array"
+  "pqrs_cf_cf_ptr"
   "pqrs_cf_string"
   "pqrs_hid"
   "pqrs_osx_iokit_object_ptr"
@@ -117,6 +117,7 @@ set(_DEPS_pqrs_osx_iokit_hid_device
   "pqrs_osx_iokit_types"
 )
 set(_DEPS_pqrs_osx_iokit_hid_device_open_checker
+  "pqrs_gsl"
   "pqrs_osx_iokit_hid_manager"
   "pqrs_osx_iokit_return"
 )
@@ -124,6 +125,7 @@ set(_DEPS_pqrs_osx_iokit_hid_device_report_monitor
   "nod"
   "pqrs_cf_run_loop_thread"
   "pqrs_dispatcher"
+  "pqrs_gsl"
   "pqrs_osx_iokit_hid_device"
   "pqrs_osx_iokit_return"
   "pqrs_osx_iokit_types"
@@ -140,6 +142,7 @@ set(_DEPS_pqrs_osx_iokit_hid_event_system_client
 )
 set(_DEPS_pqrs_osx_iokit_hid_manager
   "pqrs_cf_number"
+  "pqrs_gsl"
   "pqrs_hid"
   "pqrs_osx_iokit_service_monitor"
 )
@@ -147,15 +150,11 @@ set(_DEPS_pqrs_osx_iokit_hid_device_events_monitor
   "nod"
   "pqrs_cf_run_loop_thread"
   "pqrs_dispatcher"
+  "pqrs_gsl"
   "pqrs_osx_chrono"
   "pqrs_osx_iokit_hid_device"
   "pqrs_osx_iokit_return"
   "pqrs_osx_iokit_types"
-)
-set(_DEPS_pqrs_osx_iokit_hid_system
-  "eternal"
-  "pqrs_hid"
-  "pqrs_osx_iokit_service_monitor"
 )
 set(_DEPS_pqrs_osx_iokit_hid_value
   "pqrs_hid"
@@ -167,6 +166,7 @@ set(_DEPS_pqrs_osx_iokit_power_management
   "nod"
   "pqrs_cf_run_loop_thread"
   "pqrs_dispatcher"
+  "pqrs_gsl"
   "pqrs_osx_iokit_return"
   "pqrs_osx_kern_return"
   "pqrs_thread_wait"
@@ -183,6 +183,7 @@ set(_DEPS_pqrs_osx_iokit_service_monitor
   "nod"
   "pqrs_cf_run_loop_thread"
   "pqrs_dispatcher"
+  "pqrs_gsl"
   "pqrs_osx_iokit_iterator"
   "pqrs_osx_iokit_object_ptr"
   "pqrs_osx_iokit_registry_entry"
@@ -219,6 +220,7 @@ set(_DEPS_pqrs_osx_process_codesign_monitor
 set(_DEPS_pqrs_osx_session
   "nod"
   "pqrs_cf_boolean"
+  "pqrs_cf_cf_ptr"
   "pqrs_cf_number"
   "pqrs_cf_string"
   "pqrs_dispatcher"
@@ -257,6 +259,7 @@ set(_DEPS_pqrs_spdlog
   "nod"
   "pqrs_dispatcher"
   "pqrs_gsl"
+  "pqrs_string"
   "spdlog"
 )
 set(_DEPS_pqrs_unix_domain_stream
